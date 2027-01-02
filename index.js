@@ -1,6 +1,6 @@
 // template_inqf8qa
 // service_cp8o3pl
-// rZfEOGP29MwGZc1ot
+// "rZfEOGP29MwGZc1ot"
 
 function contact(event) {
   event.preventDefault();
@@ -14,12 +14,10 @@ function contact(event) {
     'service_cp8o3pl',
     'template_inqf8qa',
     event.target,
-    'rZfEOGP29MwGZc1ot'
+    "rZfEOGP29MwGZc1ot"
   ).then( () => {
-    throw new Error("error");
      loading.classList.remove("modal__overlay--visible")
-     success.classList += "modal__overlay--visible"
-    console.log('this worked!')
+     success.classList += " modal__overlay--visible"
   }).catch( () => {
     loading.classList.remove("modal__overlay--visible")
     alert(
